@@ -681,14 +681,6 @@ Suggested `.gitignore` entry, so the data never gets committed by accident:
 
 ---
 
-## ⚖️ 10. Rules, data and license
-
-- **Data:** the competition data is **not included** in this repository. It's provided under the competition rules and must be downloaded from the Kaggle competition page by participants.
-- **Code sharing:** this repo was kept **private** until the competition ended, as the competition rules require.
-- **License:** the code in this repository is released under the **MIT License**. It covers our code only, not the competition data or course materials.
-
----
-
 <p align="center">
 Purdue University · MSBAIM · QM 571 Data Mining · Fall 2026
 </p>
