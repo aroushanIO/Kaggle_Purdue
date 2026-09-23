@@ -1,0 +1,55 @@
+# ==========================================================
+# QM 571 Ad Click Prediction - .gitignore
+# ==========================================================
+
+# ---------- Competition data (must NOT be shared) ----------
+# The Kaggle data is covered by the competition rules.
+*.csv
+*.parquet
+*.zip
+*.numbers
+*.xlsx
+*.xls
+data/
+
+# ---------- Submissions / model outputs ----------
+submission*.csv
+submissions/
+model_comparison.csv
+*.pkl
+*.joblib
+*.h5
+*.keras
+saved_models/
+
+# ---------- Course materials (not ours to share) ----------
+Python_DNN*.ipynb
+python_dnn*.py
+
+# ---------- Jupyter / Colab ----------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# ---------- macOS ----------
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# ---------- Windows ----------
+Thumbs.db
+desktop.ini
+
+# ---------- Editors ----------
+.vscode/
+.idea/
+*.swp
